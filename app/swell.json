@@ -1,0 +1,22 @@
+{
+  "id": "mooring",
+  "name": "Mooring",
+  "type": "theme",
+  "version": "0.1.0",
+  "description": "A classic, warm storefront with serif type, for any kind of shop",
+  "price": 0,
+  "preview_src": "assets/preview.png",
+  "preview_mobile_src": "assets/preview-mobile.png",
+  "theme": {
+    "storefront": {
+      "app": "wave"
+    },
+    "listing": {
+      "industries": [],
+      "styles": ["warm"],
+      "features": ["filters", "quick_add", "subscriptions", "swatches"],
+      "catalog_sizes": ["few", "some"],
+      "best_for": "Any shop that wants a classic, welcoming look with serif type"
+    }
+  }
+}
