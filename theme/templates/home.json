@@ -6,8 +6,8 @@
       "type": "framed_hero",
       "props": {
         "kicker": "Welcome in",
-        "heading": "Good things for\neveryday *living*",
-        "text": "Well-made goods, chosen with care and ready to become old favorites.",
+        "heading": "Discover our latest *products*",
+        "text": "Shop new arrivals and customer favorites.",
         "cta_label": "Shop now",
         "cta_href": "/products",
         "more_label": "Browse categories",
@@ -47,8 +47,8 @@
       "type": "story_split",
       "props": {
         "opening": "A note from the shop",
-        "heading": "Made to be used, and loved for years",
-        "letter": "We started this shop to gather the things we reach for every day: honest materials, careful making and a fair price.\n\nEverything here is something we would happily keep in our own homes. We hope you find a new favorite.",
+        "heading": "About us",
+        "letter": "Learn more about who we are and what we make.",
         "sign_off": "From all of us",
         "picture_side": "left",
         "initial": "on",
