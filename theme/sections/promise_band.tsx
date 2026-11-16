@@ -1,3 +1,4 @@
+import type { IconName } from 'ui-kit';
 import { Container, Icon, sectionColours } from 'ui-kit';
 
 // A band in the theme's deep accent color (or parchment) holding up to four short notes from the shop side by side,
@@ -22,7 +23,7 @@ export const schema = {
   ],
 } as const;
 
-type Note = { symbol?: string; headline?: string; detail?: string; link?: string };
+type Note = { symbol?: IconName; headline?: string; detail?: string; link?: string };
 type Props = { promises?: Note[]; band?: string; background_colour?: string; text_colour?: string };
 
 export const styles = `

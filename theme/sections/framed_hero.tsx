@@ -95,7 +95,7 @@ export default function FramedHero(p: Props) {
                 <span className="fh-corner fh-corner--top" aria-hidden="true" />
                 <span className="fh-corner fh-corner--end" aria-hidden="true" />
                 <div className="uk-media" style={{ aspectRatio: '4 / 5', maxHeight: '78vh' }}>
-                  <Image image={photo} alt={photo.alt ?? ''} sizes="(max-width: 900px) calc(100vw - 84px), 520px" priority />
+                  <Image image={{ ...photo, alt: photo.alt ?? '' }} alt={photo.alt ?? ''} sizes="(max-width: 900px) calc(100vw - 84px), 520px" priority />
                 </div>
               </div>
             </div>

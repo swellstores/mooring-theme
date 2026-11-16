@@ -69,7 +69,7 @@ export default function StorySplit(p: Props) {
           <div className={p.picture_side === 'right' ? 'sn-row sn-row--end' : 'sn-row'}>
             <div className="sn-photo">
               <div className="uk-media" style={{ aspectRatio: '1 / 1' }}>
-                <Image image={photo} alt={photo.alt ?? ''} sizes="(max-width: 900px) calc(100vw - 70px), 520px" />
+                <Image image={{ ...photo, alt: photo.alt ?? '' }} alt={photo.alt ?? ''} sizes="(max-width: 900px) calc(100vw - 70px), 520px" />
               </div>
             </div>
             {letter}

@@ -1,6 +1,6 @@
 {
   "note": "Written by wave/dev/build-theme.mjs. Do not edit files here: edit the core or the theme folder, then build.",
-  "core": "../../theme-core",
+  "core": "../../wave/theme-core",
   "theme": "../../theme-classic",
   "files": {
     ".gitignore": "733961d725dbb9949a0c56081b74be6b056cdca54a228e40141b6d051dd63ecb",
@@ -39,7 +39,7 @@
     "theme/sections/faq.tsx": "6873935bdf3bcc7b88d4256dcf13f405778e85b633bf76fe45b076a3a906c6e0",
     "theme/sections/featured_products.tsx": "fafd4817fafa7073109048a6914946ef273870c2e0bc1b6f260b602e645cef2c",
     "theme/sections/footer.tsx": "e50dd7457eacdbf2afdb27a15c84eb84eeb02c068592e79dc63953bc8534a26f",
-    "theme/sections/framed_hero.tsx": "e7bbb02ce830634c5da25a4bfe2fb9f16d2092095e592ea9d80d0fc5c1efd13c",
+    "theme/sections/framed_hero.tsx": "94c6ca557552cfaeafc5dd89fa3d805e263c061d3b3ee3339996ce817f0876ef",
     "theme/sections/header.tsx": "8565715eda32561c7187b98c866eb7028d471368299aabf64feecf03baae6327",
     "theme/sections/login_form.tsx": "a73a0ead218d61d47b86a4f480986746ae9951bdd358312604052a23dfc645be",
     "theme/sections/not_found.tsx": "a5537e1cf29b681264cdd66a787b2e655b6f0681f7fba05ed9fe08ca80269aa2",
@@ -51,9 +51,9 @@
     "theme/sections/product_details.tsx": "c5ffb21c1fab78e32f6cf8b933dd9a7b4699a7c54b7b0280035b29b499a576d1",
     "theme/sections/product_grid.tsx": "944c64f885ada7633ba441780853a60462d2a477ff687109331e87cffd657d89",
     "theme/sections/product_page.tsx": "c75e69435980384841458c846f9b18f5cf933d0d6f2fdb67afd52f2cefe86d95",
-    "theme/sections/promise_band.tsx": "8ec955d83035e65bcc2567de632f026327561d892f542fc434c27560caa3ecca",
+    "theme/sections/promise_band.tsx": "52a4989c768d89f13d6ddae24f0ca444f54c54adf0acc44e611fe2f940b031a5",
     "theme/sections/search_results.tsx": "b53c7decb404536571f528966765c7e123510863cd75f04c53fc8356021b277d",
-    "theme/sections/story_split.tsx": "abbb0be390616b92aa5f1525f978ffdd20d1b07d09ccb41d24f375652bbf8e9f",
+    "theme/sections/story_split.tsx": "12663311acd58ee7d37dafefd509db84b8d2c254c547a92d9bd2a2ca697e496e",
     "theme/templates/account-login.json": "bcd28eb0a003b26774b0de1fcb1e4321803083099cb153b63d7f4d61d6d3cc6a",
     "theme/templates/account.json": "bea81cfb0f744380e6717081d7e8715ad32561576c5b9ce4ccde13dca99b8c2c",
     "theme/templates/blog-post.json": "9bdafc4dfe35a6c17a7f9ef90de9fe8dad86fc2a518ae6723f32520ecba5c272",
