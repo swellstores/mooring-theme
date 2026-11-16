@@ -4,10 +4,10 @@
   "theme": "../../theme-classic",
   "files": {
     ".gitignore": "733961d725dbb9949a0c56081b74be6b056cdca54a228e40141b6d051dd63ecb",
-    "DESCRIPTION.md": "f8ec621546ce9155bb40d9a7c4b3444b6dc692d7947c951bf790d6f151972840",
+    "DESCRIPTION.md": "e92962a7af5285b2ccc6e25c5760fe01451d923b29b7e2366c03027e6150c048",
     "assets/preview-mobile.png": "b900784981c86ceffa962cd2c793a00759d6e5ec5e1b1e55159514eef9c4dc11",
     "assets/preview.png": "6f9a21583c8b87adb0d1fee9a95353b26817ac1e49b70bacf9215e585acf5324",
-    "swell.json": "580e7d222d003c08f64726eb4e627e9ee2e8d0e65d2a4d0a166b64374237b05d",
+    "swell.json": "96cd1f13b8d47e551168924b4a9a96af66df1e2d48ef00cb57d6ae3bb3b1ec7c",
     "theme/blocks/collection_card.tsx": "2ca11a8f3a591fc835abc5ade4396b13cc8202908d0b8bff1d862df40d643f5f",
     "theme/blocks/hotspot.tsx": "b6384925cc674f15cc1fb1e4c30edb10e668bcbdc4c84a7633f6fd219f21ba94",
     "theme/blocks/link_column.tsx": "3d3bec86078dcf702fc8368d0ac8f1941217064b09350e060946e2dc6f04e8a8",
