@@ -25,7 +25,7 @@ How it stays apart from Nacre (editorial luxury, also serif): Nacre is bone and 
 | `promise_band` | Merchant notes (no claims in the sample copy) |
 | `collection_intro` | The page's category: trail, name, description, image, subcategories |
 | `product_catalog` | The category's products, filters, sort, pages; subcategory links in a sidebar |
-| `product_page` | The product: photos, form, up-sells, description, bundle, attributes; merchant text blocks and folds |
+| `product_page` | The product: photos, then a card of blocks (ProductInfo, 2026-11-25): the core product blocks with its own `description_fold`, `bundle_fold` and `details_fold`; merchant text, folds (collapsible rows) and app blocks |
 
 Everything else (cart, search, account, blog, pages, policies, 404, header, footer, newsletter) is the core's, styled by the tokens. Header and footer are the core sections with navy colors set in the groups.
 
