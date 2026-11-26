@@ -113,7 +113,7 @@ export default function ProductCatalog(p: Props) {
                 <ul className="uk-grid uk-grid--3 uk-grid--products" style={{ marginTop: 'var(--uk-space-6)' }}>
                   {items.map((x, i) => (
                     <li key={x.id} className="pc-card">
-                        <ProductCard product={x} columns={3} sizes="(max-width: 560px) calc(50vw - 42px), (max-width: 900px) calc(50vw - 58px), 270px" priority={i < 3} pricesHidden={hidden} swap={ts.cards_hover_photo !== false} badges={ts.cards_badges !== false} swatches={ts.cards_color_dots === false ? 0 : 5} labels={{ was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out'), sale: t('product.sale') }} />
+                        <ProductCard product={x} columns={3} sizes="(max-width: 560px) calc(50vw - 42px), (max-width: 900px) calc(50vw - 58px), 270px" priority={i < 3} pricesHidden={hidden} swap={ts.cards_hover_photo !== false} badges={ts.cards_badges !== false} swatches={ts.cards_color_dots === false ? 0 : 5} labels={{ was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out'), sale: t('product.sale'), rating: (average, count) => t('product.rated', { average, count }) }} />
                         {ts.cards_add_button === true ? <div style={{ marginTop: 12 }}><QuickAdd product={x} full pricesHidden={hidden} labels={{ add: t('product.quick_add'), choose: t('product.choose') }} /></div> : null}
                     </li>
                   ))}

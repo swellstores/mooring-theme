@@ -42,6 +42,12 @@ export const schema = {
       { type: 'product_description' }, { type: 'bundle_fold' }, { type: 'details_fold' },
     ],
     required: ['add_to_cart'],
+    migrate: [
+      { block: 'pairs_with', props: { products: 'pairs' } },
+      { block: 'details_fold', when: { show_attributes: 'hide' }, hide: true },
+      { block: 'product_description', when: { story_fold: 'fold' }, swap: 'description_fold' },
+      { add: 'collapsible_row', items: 'shop_folds', props: { title: 'label', text: 'words' }, set: { open: 'closed' }, after: 'details_fold' },
+    ],
   },
 } as const;
 
@@ -58,16 +64,14 @@ export const styles = `
 & .pp-card [data-block]:empty { display: none; }
 & .pp-card .uk-product-info > div:not([data-block]):not(.uk-product-rows) { display: grid; gap: var(--uk-space-3); }
 & .pp-card .uk-product-info > div:not([data-block]):not(.uk-product-rows)::after { content: ""; display: block; width: 56px; height: 2px; background: var(--uk-color-highlight); }
-& .pp-card [data-block-type="product_breadcrumbs"] > div { margin-bottom: 0 !important; }
+& .pp-card .uk-product-trail { margin-bottom: 0; }
 & .pp-card [data-block-type="product_title"] > .uk-heading { margin: 0 !important; font-family: var(--uk-font-heading); font-weight: 400; font-size: var(--uk-heading-lg); line-height: 1.18; letter-spacing: normal; color: var(--uk-color-heading); text-wrap: balance; }
-& .pp-card [data-block-type="product_rating"] > p { margin: 0 !important; }
+& .pp-card .uk-product-rating { margin: 0; }
 & .pp-card [data-block-type="product_rating"] .uk-stars { gap: 2px; color: var(--uk-color-highlight); }
 & .pp-card [data-block-type="product_rating"] .uk-stars > svg { stroke: none; }
 & .pp-card [data-block-type="product_rating"] .uk-stars > svg[fill="none"] { display: none; }
-& .pp-card [data-block-type="pairs_with"] h2 { margin: 0 0 var(--uk-space-3) !important; font-family: var(--uk-font-heading); font-weight: 400 !important; font-size: var(--uk-text-md) !important; color: var(--uk-color-heading) !important; }
-& .pp-card .uk-product-info > :is([data-block-type="description_fold"], [data-block-type="bundle_fold"], [data-block-type="details_fold"], .uk-product-rows) { border-top: 1px solid var(--uk-color-line); }
-& .pp-card .uk-product-info > :is([data-block-type="description_fold"], [data-block-type="bundle_fold"], [data-block-type="details_fold"], .uk-product-rows):not(:empty) + :is([data-block-type="description_fold"], [data-block-type="bundle_fold"], [data-block-type="details_fold"], .uk-product-rows), & .pp-card .uk-product-info > :is([data-block-type="description_fold"], [data-block-type="bundle_fold"], [data-block-type="details_fold"], .uk-product-rows):not(:empty) + :is([data-block-type="description_fold"], [data-block-type="bundle_fold"], [data-block-type="details_fold"], .uk-product-rows):empty + :is([data-block-type="description_fold"], [data-block-type="bundle_fold"], [data-block-type="details_fold"], .uk-product-rows), & .pp-card .uk-product-info > :is([data-block-type="description_fold"], [data-block-type="bundle_fold"], [data-block-type="details_fold"], .uk-product-rows):not(:empty) + :is([data-block-type="description_fold"], [data-block-type="bundle_fold"], [data-block-type="details_fold"], .uk-product-rows):empty + :is([data-block-type="description_fold"], [data-block-type="bundle_fold"], [data-block-type="details_fold"], .uk-product-rows):empty + :is([data-block-type="description_fold"], [data-block-type="bundle_fold"], [data-block-type="details_fold"], .uk-product-rows) { margin-top: calc(-1 * var(--uk-space-5)); border-top: 0; }
-& .pp-card .uk-product-info > :is([data-block-type="description_fold"], [data-block-type="bundle_fold"], [data-block-type="details_fold"], .uk-product-rows) summary { font-family: var(--uk-font-heading); font-weight: 400; letter-spacing: .04em; color: var(--uk-color-heading); }
+& .pp-card .uk-pairs-heading { margin: 0 0 var(--uk-space-3); font-family: var(--uk-font-heading); font-weight: 400; font-size: var(--uk-text-md); color: var(--uk-color-heading); }
+& .pp-card .uk-product-rows summary { font-family: var(--uk-font-heading); font-weight: 400; letter-spacing: .04em; color: var(--uk-color-heading); }
 & .pp-noqty [data-block-type="product_quantity"] { display: none; }
 @media (max-width: 900px) { & .pp-gallery { grid-template-columns: minmax(0, 1fr); } & .pp-gallery > .pp-mat { order: -1; } & .pp-thumbs { grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); } }
 @media (min-width: 901px) { & .pp-sticky { position: sticky; top: calc(var(--uk-header-sticky, 0px) + 24px); } }
@@ -115,7 +119,7 @@ export default function ProductPage(p: Props) {
             </div>
           </div>
           <div className={quantity ? 'pp-card' : 'pp-card pp-noqty'}>
-            <ProductInfo product={item} primary={own} locale={p.site?.locale} pricesHidden={hidden} blocks={p.blocks} />
+            <ProductInfo product={item} primary={own} locale={p.site?.locale} pricesHidden={hidden} blocks={p.blocks} rows={['description_fold', 'bundle_fold', 'details_fold']} />
           </div>
         </div>
       </Container>

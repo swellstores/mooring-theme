@@ -52,7 +52,7 @@ export default function FeaturedProducts(p: Props) {
   const n = p.per_row === '3' ? 3 : 4;
   const opts = p.site?.theme_settings ?? {};
   const gated = pricesHiddenFor(p.site, t('product.sign_in_prices'), { label: t('product.prices_pending'), href: opts.apply_page });
-  const words = { was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out'), sale: t('product.sale') };
+  const words = { was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out'), sale: t('product.sale'), rating: (average: number, count: number) => t('product.rated', { average, count }) };
   return (
     <section className={p.surface === 'parchment' ? 'fp fp--parchment' : 'fp'} style={{ ...sectionColours(p) }}>
       <Container>
