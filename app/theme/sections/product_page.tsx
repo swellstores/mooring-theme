@@ -65,7 +65,7 @@ export const styles = `
 & .pp-card .uk-product-info > div:not([data-block]):not(.uk-product-rows) { display: grid; gap: var(--uk-space-3); }
 & .pp-card .uk-product-info > div:not([data-block]):not(.uk-product-rows)::after { content: ""; display: block; width: 56px; height: 2px; background: var(--uk-color-highlight); }
 & .pp-card .uk-product-trail { margin-bottom: 0; }
-& .pp-card [data-block-type="product_title"] > .uk-heading { margin: 0 !important; font-family: var(--uk-font-heading); font-weight: 400; font-size: var(--uk-heading-lg); line-height: 1.18; letter-spacing: normal; color: var(--uk-color-heading); text-wrap: balance; }
+& .pp-card [data-block-type="product_title"] > .uk-heading { margin: 0; font-family: var(--uk-font-heading); font-weight: 400; font-size: var(--uk-heading-lg); line-height: 1.18; letter-spacing: normal; color: var(--uk-color-heading); text-wrap: balance; }
 & .pp-card .uk-product-rating { margin: 0; }
 & .pp-card [data-block-type="product_rating"] .uk-stars { gap: 2px; color: var(--uk-color-highlight); }
 & .pp-card [data-block-type="product_rating"] .uk-stars > svg { stroke: none; }
