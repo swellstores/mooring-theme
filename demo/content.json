@@ -2877,19 +2877,66 @@
       "templates": [
         "product"
       ],
-      "sections": {
-        "product": {
-          "shop_folds": [
-            {
-              "label": "Gift wrapping",
-              "words": "Every order is wrapped by hand in cream tissue and tied with cotton ribbon, at no charge. Add a note at checkout and we will write it out on one of our cards. Gift parcels never show prices."
-            },
-            {
-              "label": "Shipping and returns",
-              "words": "We ship from Vermont within two working days: $6 standard, free on orders over $60 to the US and Canada. Unused items can come back within 30 days of delivery."
+      "sections": {},
+      "blocks": {
+        "product": [
+          {
+            "type": "product_breadcrumbs"
+          },
+          {
+            "type": "product_title"
+          },
+          {
+            "type": "product_rating"
+          },
+          {
+            "type": "product_price"
+          },
+          {
+            "type": "variant_picker"
+          },
+          {
+            "type": "purchase_options"
+          },
+          {
+            "type": "product_quantity"
+          },
+          {
+            "type": "add_to_cart"
+          },
+          {
+            "type": "pairs_with",
+            "props": {
+              "products": {
+                "from": "up_sells",
+                "limit": 3
+              }
             }
-          ]
-        }
+          },
+          {
+            "type": "product_description"
+          },
+          {
+            "type": "bundle_fold"
+          },
+          {
+            "type": "details_fold"
+          },
+          {
+            "type": "collapsible_row",
+            "props": {
+              "title": "Gift wrapping",
+              "text": "Every order is wrapped by hand in cream tissue and tied with cotton ribbon, at no charge. Add a note at checkout and we will write it out on one of our cards. Gift parcels never show prices."
+            }
+          },
+          {
+            "type": "collapsible_row",
+            "props": {
+              "title": "Shipping and returns",
+              "text": "We ship from Vermont within two working days: $6 standard, free on orders over $60 to the US and Canada. Unused items can come back within 30 days of delivery."
+            }
+          }
+        ]
       }
     }
   ],

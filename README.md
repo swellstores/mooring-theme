@@ -26,7 +26,7 @@ Mooring is the classic and warm one of Swell's free themes; it changes the look,
 - `promise_band`: up to four short promises on a navy band
 - `collection_intro`: a category's centered title page: framed banner, name, description, subcategory links
 - `product_catalog`: a category's products with a Browse and Refine sidebar on wide screens
-- `product_page`: the product page: framed photo and thumbnails, details on a cream card, folds below
+- `product_page`: the product page: framed photo and thumbnails, details on a cream card as a column of blocks you order, hide and add to, folds below (its own blocks `description_fold`, `bundle_fold` and `details_fold`)
 
 Its own templates are home, product and collection; its own Header and Footer groups set both in navy. Its theme settings (`theme/config/settings_content.json`) cover: a sticky header; cards' second photo on hover, color dots, sale and sold-out tags and add button; the quantity box. Its colors, fonts and style choices are in `theme/config/settings.json`.
 
